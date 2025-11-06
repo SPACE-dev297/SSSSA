@@ -1,0 +1,21 @@
+h1 {
+    color: blue;
+    background-color: bisque;
+    text-align: center;
+}
+h2 {
+    color: red;
+    
+}
+h3 {
+    color: greenyellow;
+    background-color: darkcyan;
+}
+h4 {
+    color: red;
+    background-color: aquamarine;
+}
+h5{
+    color: red;
+    text-align: center;
+}
